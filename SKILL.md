@@ -1,11 +1,11 @@
 ---
-name: "update-impact-measurement"
+name: update-impact-measurement
 description: "Attributes movements in search performance to their causes without overclaiming — whether an algorithm update hit a site or it recovered, separating near-simultaneous updates, controls and before-windows, rankings-vs-clicks decomposition, AI Overview click loss, Search Console filter coverage and row caps, and migration progress with two hosts live. Load when a client asks whether an update hit them or they recovered, before attributing a movement in search visibility or traffic to a cause, or when reporting migration progress. Not for how the data is collected — GA4 backfills, tracking specs, consent or tag-delivery audits, conversions stopped in one destination and their recovery after a fix (analytics-tracking-implementation) — nor for movements in analytics series outside search, such as sessions, revenue or conversions across channels (analytics-tracking-implementation), nor for GA4 bot traffic (ga4-bot-traffic-audit)."
 license: CC-BY-4.0
 metadata:
   author: Eoghan Henn and contributors
   source: https://github.com/rebelytics/update-impact-measurement
-  version: "2.3.0"
+  version: "2.4.0"
   core_max_lines: "110"
 ---
 

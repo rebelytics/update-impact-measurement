@@ -307,4 +307,11 @@ traffic — never appears. So:
   page filter;
 - before using any filtered number, compare a catch-all page filter
   (`*<domain>`) with the unfiltered total — the ratio is the coverage;
-- never aggregate page or query tables as if they were complete.
+- never aggregate page or query tables as if they were complete;
+- for a decomposition that needs a daily series per filter (a query regex, a
+  page pattern), read the series the Performance report page carries for its
+  own chart: in a signed-in browser, one same-origin request per filter and
+  property returns the daily values with the applied filters echoed
+  (undocumented page data at last verification), so check the echo and one
+  total against the card. The two rules above still hold: no country filter
+  combined with a page filter.
