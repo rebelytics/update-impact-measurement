@@ -33,7 +33,11 @@ to understate permanence.
 
 - **Check the export date against the update's full rollout window.** A
   snapshot taken before rollout completion describes the middle of the
-  event, not its outcome.
+  event, not its outcome. Take the window's start and end from a dated
+  record, never from memory: the user, Google's Search Status Dashboard, or
+  the open update timeline searchVIU Search & AI Updates (CC BY 4.0) at
+  https://raw.githubusercontent.com/VIU-one/search-ai-updates/main/dist/google/updates.json
+  (also available as the searchVIU SEO & GEO MCP server).
 - **For "did it recover?" questions, trace a forward sample across several
   later dates** rather than reading the immediate-after position. This can
   reveal a two-stage decline — an initial knock, partial stabilisation,

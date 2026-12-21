@@ -5,4 +5,4 @@
 # A ceiling more than 3 lines above its file's count is lowered to the count.
 # The core's ceiling is metadata.core_max_lines in SKILL.md.
 migration-reporting.md 42
-update-impact.md 317 filter-scoped daily series read from the report page's own chart data; a first-party AI-features report used beside the AI Overview click-loss test
+update-impact.md 321 where an update's rollout window is taken from
