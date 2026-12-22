@@ -11,7 +11,7 @@ When a client asks whether an update hit them or they recovered, before attribut
 ## What this repo contains
 
 - `SKILL.md` — the control rule every comparison carries, the pointer list, the delivery check run before an attribution or a progress update goes out, and the published companions.
-- `references/update-impact.md` — the immediate-after snapshot as a waypoint, structural controls when time cannot separate two causes (a launch during a core update rollout included), control and before-window rules, the rankings-vs-clicks decomposition, AI Overview click loss with the first-party AI-features report beside it, and Search Console filter coverage.
+- `references/update-impact.md` — the immediate-after snapshot as a waypoint, the rollout window taken from a dated record (an open update timeline fetched only on your go), structural controls when time cannot separate two causes (a launch during a core update rollout included), control and before-window rules, the rankings-vs-clicks decomposition, AI Overview click loss with the first-party AI-features report beside it, and Search Console filter coverage.
 - `references/migration-reporting.md` — reporting while the old and the new host are both live: clicks summed, indexed counts per host, matched windows, absolute change, control domains.
 - `references/ceilings.txt` — line ceilings for the reference files, read by the skill-bundle validator.
 - `LICENSE` — CC BY 4.0.
